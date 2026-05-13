@@ -1,0 +1,63 @@
+# Goal Description
+
+Build a modern, professional, and fully responsive personal portfolio website for Mirando Lewis using React.js, Tailwind CSS, Framer Motion, and React Icons. The portfolio will feature a dark theme with glassmorphism UI, neon gradient effects, smooth scrolling, and advanced animations (hover scale, text reveal, parallax, custom cursor, and floating particles).
+
+## User Review Required
+
+- **Framework**: I propose using **Vite** to initialize the React project as it is significantly faster and more modern than Create React App.
+- **Dependencies**: The following key libraries will be installed:
+  - `framer-motion` (Animations)
+  - `react-router-dom` (Routing)
+  - `react-icons` (Icons)
+  - `@emailjs/browser` (Contact form)
+  - `swiper` (Carousels for projects/testimonials)
+  - `react-tsparticles` & `tsparticles` (Floating particles background)
+  - `react-type-animation` (Hero typing effect)
+  - `react-tilt` (Premium 3D hover effects on project cards)
+  - `react-countup` (Animated statistics counter)
+  - `react-github-calendar` (GitHub contributions section)
+
+> [!IMPORTANT]
+> Since we need a live contact form, you will need to provide your EmailJS Service ID, Template ID, and Public Key later, or I can set it up with placeholder values that you can replace. Let me know which you prefer!
+
+## Proposed Changes
+
+### Project Initialization & Setup
+- Initialize Vite React template in `e:\Bala\Portfolio`.
+- Install dependencies and configure Tailwind CSS.
+- Add custom Tailwind theme configurations (neon colors, glassmorphism, animations).
+
+### `src/data/`
+- Set up `constants.js` to store all portfolio data (experiences, projects, skills, services, testimonials) to keep the components clean.
+
+### `src/animations/`
+- Define reusable Framer Motion variants (fade-up, stagger, text-reveal) in `variants.js`.
+
+### `src/components/`
+- **Core UI**: `Navbar`, `Footer`, `CustomCursor`, `LoadingScreen`, `ParticlesBackground`.
+- **Sections**: 
+  - `Hero`: Typing animation, CTA buttons, floating particles.
+  - `About`: Professional summary, stats counter.
+  - `Skills`: Glowing cards/progress bars.
+  - `Experience`: Vertical animated timeline.
+  - `Projects`: Swiper carousel with 3D tilt cards.
+  - `Services`: Interactive cards.
+  - `GithubContributions`: GitHub calendar component.
+  - `Testimonials`: Slider for reviews.
+  - `Contact`: Glassmorphism form integrated with EmailJS.
+
+### `src/pages/`
+- `Home.jsx`: Combine all the section components sequentially with scroll-based animations.
+
+### `src/App.jsx`
+- Set up React Router, custom cursor wrapper, and smooth scrolling context.
+
+## Verification Plan
+
+### Automated Tests
+- Build the project using `npm run build` to ensure no compilation errors.
+- Run `npm run dev` to serve the application locally.
+
+### Manual Verification
+- Review the design in a browser for the dark theme, glassmorphism aesthetics, responsive layouts (mobile, tablet, desktop), and smooth performance of Framer Motion animations.
+- Test the interactive elements: custom cursor, project card tilt, and form validation.

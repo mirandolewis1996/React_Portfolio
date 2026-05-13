@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #14b8a6; /* Teal 500 */
+  --color-primary-dark: #0f766e; /* Teal 700 */
+  --color-dark-bg: #0b0c10;
+  --color-dark-surface: #1f2833;
+  --color-dark-border: rgba(255, 255, 255, 0.1);
+  
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  
+  --backgroundImage-gradient-radial: radial-gradient(var(--tw-gradient-stops));
+  --backgroundImage-hero-glow: radial-gradient(circle at 50% 50%, rgba(20, 184, 166, 0.15) 0%, rgba(11, 12, 16, 0) 50%);
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-dark-bg)] text-gray-200 font-sans antialiased selection:bg-primary/30 selection:text-primary overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+  
+  .glass-card {
+    @apply bg-[#1f2833]/60 backdrop-blur-lg border border-white/5 shadow-xl rounded-2xl;
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-teal-400 to-emerald-400;
+  }
+  
+  .neon-shadow {
+    box-shadow: 0 0 15px rgba(20, 184, 166, 0.5);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2833;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
+
+/* new changes */
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 10s linear infinite;
+}
+
+.posfix{
+  position: fixed;
+  bottom:20px;
+  right:20px;
+  z-index: 100;
+}
+
+.arrow-btn:hover{
+  background-color: #14b8a6  !important;
+}
+
+.swiper-pagination {
+  display: none !important;
+}
+.rot{
+  transform:rotate(135deg);
+}
+@media(max-width:768px){
+  .exp{
+  display:none;
+}
+}
+/* end */
