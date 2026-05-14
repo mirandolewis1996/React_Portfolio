@@ -20,7 +20,7 @@ const ParticlesBackground = () => {
           value: "transparent",
         },
       },
-      fpsLimit: 120,
+      fpsLimit: 60,
       interactivity: {
         events: {
           onClick: {
@@ -64,7 +64,7 @@ const ParticlesBackground = () => {
             enable: true,
             area: 800,
           },
-          value: 40,
+          value: typeof window !== "undefined" && window.innerWidth < 768 ? 15 : 40,
         },
         opacity: {
           value: 0.3,
@@ -76,7 +76,7 @@ const ParticlesBackground = () => {
           value: { min: 1, max: 3 },
         },
       },
-      detectRetina: true,
+      detectRetina: false,
     }),
     [],
   );

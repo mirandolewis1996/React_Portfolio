@@ -4,8 +4,15 @@ import { motion } from 'framer-motion';
 const CustomCursor = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
+    // Check if device is mobile or touch
+    if (window.innerWidth <= 768 || window.matchMedia("(pointer: coarse)").matches) {
+      setIsMobile(true);
+      return;
+    }
+
     const updateMousePosition = (e) => {
       setMousePosition({ x: e.clientX, y: e.clientY });
     };
@@ -62,6 +69,8 @@ const CustomCursor = () => {
       }
     }
   };
+
+  if (isMobile) return null;
 
   return (
     <motion.div
