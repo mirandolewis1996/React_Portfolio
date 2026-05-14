@@ -107,7 +107,7 @@ const Contact = () => {
           >
             <div className="glass-card p-8 md:p-10 rounded-3xl relative overflow-hidden">
               {/* Decorative elements */}
-              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+              <div className="hidden md:block absolute top-0 right-0 w-32 h-32 bg-primary/20 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
               
               <h3 className="text-2xl font-bold text-white mb-8 relative z-10">Send me a message</h3>
               

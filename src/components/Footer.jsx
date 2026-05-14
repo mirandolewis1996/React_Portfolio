@@ -42,7 +42,7 @@ const Footer = () => {
         </button>
       </div>
 
-      <div className="absolute bottom-[-100px] left-1/2 -translate-x-1/2 w-[300px] h-[300px] bg-primary/20 rounded-full blur-[120px] z-0"></div>
+      <div className="hidden md:block absolute bottom-[-100px] left-1/2 -translate-x-1/2 w-[300px] h-[300px] bg-primary/20 rounded-full blur-[120px] z-0"></div>
     </footer>
   );
 };

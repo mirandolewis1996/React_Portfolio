@@ -29,7 +29,7 @@ const About = () => {
             className="w-full lg:w-1/2 flex justify-center"
           >
             <div className="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-teal-400 to-emerald-600 blur-xl opacity-50 animate-pulse"></div>
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-teal-400 to-emerald-600 blur-md md:blur-xl opacity-30 md:opacity-50 animate-pulse"></div>
               <div className="absolute inset-2 glass-card rounded-2xl flex items-center justify-center p-8 text-center border-t border-l border-white/20">
                 <h3 className="text-3xl font-bold text-white leading-relaxed">
                   Building <br/>
